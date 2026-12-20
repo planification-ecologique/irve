@@ -4,6 +4,8 @@ Application web pour explorer les infrastructures de recharge pour véhicules é
 
 Site publié : [https://carto-irve.web.app](https://carto-irve.web.app)
 
+Le site n’est pas destiné à l’indexation : `index.html` envoie `noindex, nofollow`, et `public/robots.txt` (`User-agent: *` / `Disallow: /`) est servi à la racine du build.
+
 ## Stack
 
 - [Vite](https://vite.dev/) + React + TypeScript
